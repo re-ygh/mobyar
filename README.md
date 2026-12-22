@@ -1,4 +1,10 @@
-# Mobyar (موبیار) — Database Course Project (Phase 2 + Phase 3)
+# Mobyar — Database Course Project
+
+A local coursework prototype for mobile-store sales, inventory and repair workflows using FastAPI, PostgreSQL, React and Docker Compose. The Persian guide below preserves the original setup and validation limitations.
+
+[Engineering portfolio](https://rezayaghoubi.site/)
+
+## فارسی | Persian documentation
 
 > نسخهٔ آموزشی برای اجرای محلی است. کاربران و رمزهای عبور بخش Seed نمونه‌اند؛ قبل از هر استقرار واقعی باید آن‌ها و `JWT_SECRET_KEY` تغییر کنند. کد Python از نظر نحو، فایل Compose و build رابط React بررسی شدند. اجرای کامل با Docker در این آماده‌سازی تأیید نشد، چون دانلود وابستگی‌های Python از PyPI در محیط بررسی timeout شد.
 
